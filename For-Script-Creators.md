@@ -1,5 +1,6 @@
 This program was designed with full backwards compatibility for old Cleanitol scripts. While the [old instructions](https://www.sc4devotion.com/forums/index.php?topic=3797.0) for script creation are still valid, there are multiple improvements which allow for more features and flexibility when creating scripts. 
 
+## Creating a Cleanitol Script
 The scripts are simple text files composed of one or more rules, with each rule on its own line. There are six types of rules.
 
 ### Script Comments
