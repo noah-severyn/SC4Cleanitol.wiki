@@ -1,3 +1,6 @@
+# Installation
+No installation is required. Simply run the included `SC4CleanitolWPF.exe` executable.
+
 # Requirements
 * **Windows XP with Service Pack 2 or higher**
 * **.NET7 runtime version > 7.0.0** 
