@@ -1,6 +1,6 @@
 This program works by analyzing the contents of a script (commonly referred to as a Cleanitol file or Cleanitol script). These scripts are text files and may be included with certain mods or dependency packs. These scripts can:
 * Search for outdated and obsolete plugin files and give you the option to remove them from your plugins folder,
-* Search for non SC4 files and give you the option to remove them from your plugins folder, and
+* Search for non SC4 files like readmes and screenshots and give you the option to remove them from your plugins folder, and
 * Search your plugins folder for dependencies and notify you of missing dependencies and where to download them.
 
 This program also includes an updated version of `CleanupList.txt`, which is a nearly comprehensive list of all non SC4 files which may be in your plugins folder. Running this script to find and remove these files from plugins will result in a quicker loading time when playing the game - the fewer files in Plugins the game has to parse the quicker the game will load. Contact me if I am missing any extensions and I will add them to this file for future distributions.
